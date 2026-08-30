@@ -6,6 +6,6 @@
  
 
 <h3 align="center"> Little about me:
-<h3 align="center"> Hi! I'm danish and 22 years old. I have ADHD and my favourite colour is Purple
+<h3 align="center"> Hi! I'm danish and 23 years old. I have ADHD and my favourite colour is Purple
 <h3 align="center"> Here's some of my obsessions: SVSSS, YUWU, Amphibia, Dragons and Snakes
 <h3 align="center"> The Character you see is my own OC called Bright! Art made by friends I've bought 
